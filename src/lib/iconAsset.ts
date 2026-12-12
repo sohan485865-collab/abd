@@ -1,0 +1,3 @@
+const ICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0f766e"/><stop offset="100%" stop-color="#0d9488"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#bg)"/><path d="M214 116h84c11 0 20 9 20 20v78h78c11 0 20 9 20 20v84c0 11-9 20-20 20h-78v78c0 11-9 20-20 20h-84c-11 0-20-9-20-20v-78h-78c-11 0-20-9-20-20v-84c0-11 9-20 20-20h78v-78c0-11 9-20 20-20z" fill="#ffffff"/><circle cx="384" cy="128" r="24" fill="#fbbf24"/></svg>`;
+
+export const APP_ICON_DATA_URI = `data:image/svg+xml;utf8,${encodeURIComponent(ICON_SVG)}`;

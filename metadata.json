@@ -1,0 +1,6 @@
+{
+  "name": "PharmaCare Pro",
+  "description": "Offline-first Android PWA pharmacy & POS app with box-to-piece stock conversion, expiry & low-stock control, 1-minute 7-day auto-backup, WhatsApp sharing, and Tailscale multi-phone sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

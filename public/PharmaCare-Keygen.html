@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PharmaCare Pro — Offline License Keygen</title>
+  <style>
+    :root { --p: #0f766e; --pd: #115e59; --bg: #f1f5f9; --card: #ffffff; --b: #cbd5e1; --txt: #0f172a; --mut: #475569; }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    body { margin: 0; padding: 16px; background: var(--bg); color: var(--txt); }
+    .wrap { max-width: 760px; margin: 0 auto; background: var(--card); border: 1px solid var(--b); border-radius: 20px; padding: 20px; box-shadow: 0 12px 30px rgba(15, 23, 42, .08); }
+    .hdr { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 1px solid #e2e8f0; padding-bottom: 14px; margin-bottom: 16px; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: 20px; color: var(--p); }
+    .sub { font-size: 12.5px; color: var(--mut); margin-top: 4px; }
+    .badge { padding: 5px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; background: #d1fae5; color: #065f46; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 5px; }
+    input, select, textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--b); border-radius: 12px; font-size: 13.5px; background: #f8fafc; color: var(--txt); }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p); background: #fff; box-shadow: 0 0 0 3px rgba(15, 118, 110, .14); }
+    textarea[readonly] { font-family: ui-monospace, Consolas, monospace; font-size: 12px; min-height: 92px; }
+    .box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 14px; margin: 14px 0; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .preset-btn { min-height: 36px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--b); background: #fff; color: #334155; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .preset-btn.active { background: var(--p); color: #fff; border-color: var(--p); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+    .btn { min-height: 46px; padding: 10px 16px; border: none; border-radius: 12px; font-size: 13.5px; font-weight: 700; cursor: pointer; color: #fff; background: var(--p); display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: 1 1 160px; }
+    .btn:hover { background: var(--pd); }
+    .btn-dark { background: #1e293b; }
+    .btn-wa { background: #16a34a; }
+    .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; background: #0f172a; color: #e2e8f0; border-radius: 14px; padding: 12px; margin: 14px 0; font-size: 12px; }
+    @media (max-width: 640px) { .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .summary .k { font-size: 10.5px; color: #94a3b8; text-transform: uppercase; }
+    .summary .v { font-weight: 800; color: #fff; margin-top: 3px; word-break: break-word; }
+    .msg { font-size: 12.5px; font-weight: 700; min-height: 20px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hdr">
+      <div>
+        <h1>PharmaCare Pro — Offline Keygen</h1>
+        <div class="sub">Generate Device-Locked License Keys offline (All 14 menus stay unlocked)</div>
+      </div>
+      <span class="badge">SK2-HMAC Offline Ready</span>
+    </div>
+
+    <div class="grid">
+      <div>
+        <label for="kg-mid">1. Client Device ID (or ALL for any device) *</label>
+        <input id="kg-mid" type="text" placeholder="e.g. A1B2C3D4E5F67890" style="font-family:monospace;text-transform:uppercase" oninput="updateSummary()" />
+      </div>
+      <div>
+        <label for="kg-shop">2. Pharmacy / Shop Name *</label>
+        <input id="kg-shop" type="text" placeholder="e.g. Bismillah Pharmacy" oninput="updateSummary()" />
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="grid">
+        <div>
+          <label for="kg-plan">3. License Validity *</label>
+          <select id="kg-plan" onchange="onPlanChange()">
+            <option value="7D">7 Days</option>
+            <option value="15D">15 Days</option>
+            <option value="1M">1 Month</option>
+            <option value="3M">3 Months</option>
+            <option value="6M">6 Months</option>
+            <option value="1Y" selected>1 Year</option>
+            <option value="2Y">2 Years</option>
+            <option value="LIFETIME">Lifetime</option>
+            <option value="CUSTOM">Custom Expiry Date</option>
+          </select>
+        </div>
+        <div id="custom-exp-wrap" style="display:none">
+          <label for="kg-exp-date">Custom Expiry Date *</label>
+          <input id="kg-exp-date" type="date" oninput="updateSummary()" />
+        </div>
+      </div>
+      <div class="preset-row" id="plan-presets">
+        <button type="button" class="preset-btn" data-plan="7D" onclick="pickPlan('7D')">7 Days</button>
+        <button type="button" class="preset-btn" data-plan="1M" onclick="pickPlan('1M')">1 Month</button>
+        <button type="button" class="preset-btn" data-plan="3M" onclick="pickPlan('3M')">3 Months</button>
+        <button type="button" class="preset-btn" data-plan="6M" onclick="pickPlan('6M')">6 Months</button>
+        <button type="button" class="preset-btn active" data-plan="1Y" onclick="pickPlan('1Y')">1 Year</button>
+        <button type="button" class="preset-btn" data-plan="LIFETIME" onclick="pickPlan('LIFETIME')">Lifetime</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="grid">
+        <div>
+          <label for="kg-users">4. Max Users Allowed *</label>
+          <select id="kg-users" onchange="updateSummary()">
+            <option value="1">1 User (Admin Only)</option>
+            <option value="2">2 Users</option>
+            <option value="3">3 Users</option>
+            <option value="5" selected>5 Users</option>
+            <option value="10">10 Users</option>
+            <option value="UNLIMITED">Unlimited Users</option>
+          </select>
+        </div>
+        <div>
+          <label for="kg-wa-phone">Client WhatsApp Phone (Optional)</label>
+          <input id="kg-wa-phone" type="tel" placeholder="e.g. 01712345678" />
+        </div>
+      </div>
+    </div>
+
+    <div class="summary">
+      <div><div class="k">Shop</div><div class="v" id="sum-shop">-</div></div>
+      <div><div class="k">Device ID</div><div class="v" id="sum-mid" style="font-family:monospace">-</div></div>
+      <div><div class="k">Expiry</div><div class="v" id="sum-exp">-</div></div>
+      <div><div class="k">Users</div><div class="v" id="sum-users">5 Users</div></div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="btn" onclick="generateKey()">Generate License Key</button>
+      <button type="button" class="btn btn-dark" id="copy-btn" onclick="copyKey()">Copy Key</button>
+      <button type="button" class="btn btn-wa" onclick="sendWhatsApp()">Send via WhatsApp</button>
+    </div>
+
+    <div>
+      <label for="kg-output">Generated License Key:</label>
+      <textarea id="kg-output" readonly onclick="this.select()" placeholder="Click Generate License Key above..."></textarea>
+    </div>
+    <div id="kg-msg" class="msg"></div>
+
+    <div class="box" style="margin-top:16px">
+      <label for="kg-inspect">Inspect / Renew Existing License Key (Optional)</label>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <input id="kg-inspect" type="text" placeholder="Paste existing key here..." style="flex:1;font-family:monospace" />
+        <button type="button" class="preset-btn" onclick="inspectKey()">Load Info</button>
+      </div>
+      <div id="kg-inspect-msg" class="msg"></div>
+    </div>
+  </div>
+
+  <script>
+    const SIGNING_SECRET = 'SOHAN-IT::PHARMACARE-PRO::2026::KEY-SIGN';
+    const $ = (id) => document.getElementById(id);
+
+    const K256 = new Uint32Array([
+      0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+    ]);
+
+    function utf8Bytes(str) { return new TextEncoder().encode(str); }
+    function bytesToB64(bytes) {
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+    function utf8ToB64(str) { return bytesToB64(utf8Bytes(str)); }
+    function b64ToUtf8(b64) {
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+    function sha256Bytes(msgBytes) {
+      const l = msgBytes.length;
+      const bitLenHi = Math.floor((l * 8) / 0x100000000);
+      const bitLenLo = (l * 8) >>> 0;
+      const padLen = ((l + 9 + 63) & ~63);
+      const padded = new Uint8Array(padLen);
+      padded.set(msgBytes);
+      padded[l] = 0x80;
+      const dv = new DataView(padded.buffer);
+      dv.setUint32(padLen - 8, bitLenHi, false);
+      dv.setUint32(padLen - 4, bitLenLo, false);
+      const H = new Uint32Array([0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19]);
+      const W = new Uint32Array(64);
+      const rotr = (x, n) => (x >>> n) | (x << (32 - n));
+      for (let off = 0; off < padLen; off += 64) {
+        for (let i = 0; i < 16; i++) W[i] = dv.getUint32(off + i * 4, false);
+        for (let i = 16; i < 64; i++) {
+          const s0 = rotr(W[i - 15], 7) ^ rotr(W[i - 15], 18) ^ (W[i - 15] >>> 3);
+          const s1 = rotr(W[i - 2], 17) ^ rotr(W[i - 2], 19) ^ (W[i - 2] >>> 10);
+          W[i] = (W[i - 16] + s0 + W[i - 7] + s1) >>> 0;
+        }
+        let a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+        for (let i = 0; i < 64; i++) {
+          const S1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);
+          const ch = (e & f) ^ (~e & g);
+          const temp1 = (h + S1 + ch + K256[i] + W[i]) >>> 0;
+          const S0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);
+          const maj = (a & b) ^ (a & c) ^ (b & c);
+          const temp2 = (S0 + maj) >>> 0;
+          h = g; g = f; f = e; e = (d + temp1) >>> 0;
+          d = c; c = b; b = a; a = (temp1 + temp2) >>> 0;
+        }
+        H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;
+        H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + g) >>> 0; H[7] = (H[7] + h) >>> 0;
+      }
+      const out = new Uint8Array(32);
+      const outDv = new DataView(out.buffer);
+      for (let i = 0; i < 8; i++) outDv.setUint32(i * 4, H[i], false);
+      return out;
+    }
+    function hmacSha256Base64(secret, message) {
+      let key = utf8Bytes(secret);
+      if (key.length > 64) key = sha256Bytes(key);
+      const kIpad = new Uint8Array(64), kOpad = new Uint8Array(64);
+      for (let i = 0; i < 64; i++) {
+        const kb = i < key.length ? key[i] : 0;
+        kIpad[i] = kb ^ 0x36; kOpad[i] = kb ^ 0x5c;
+      }
+      const msg = utf8Bytes(message);
+      const inner = new Uint8Array(64 + msg.length);
+      inner.set(kIpad, 0); inner.set(msg, 64);
+      const outer = new Uint8Array(64 + 32);
+      outer.set(kOpad, 0); outer.set(sha256Bytes(inner), 64);
+      return bytesToB64(sha256Bytes(outer));
+    }
+
+    function pickPlan(v) { $('kg-plan').value = v; onPlanChange(); }
+    function onPlanChange() {
+      const v = $('kg-plan').value;
+      $('custom-exp-wrap').style.display = v === 'CUSTOM' ? 'block' : 'none';
+      if (v === 'CUSTOM' && !$('kg-exp-date').value) {
+        const d = new Date(); d.setFullYear(d.getFullYear() + 1);
+        $('kg-exp-date').value = d.toISOString().split('T')[0];
+      }
+      document.querySelectorAll('#plan-presets .preset-btn').forEach(b => b.classList.toggle('active', b.dataset.plan === v));
+      updateSummary();
+    }
+    function computeExpiry() {
+      const p = $('kg-plan').value;
+      if (p === 'LIFETIME') return 'LIFETIME';
+      if (p === 'CUSTOM') return $('kg-exp-date').value || '';
+      const d = new Date();
+      if (p === '7D') d.setDate(d.getDate() + 7);
+      else if (p === '15D') d.setDate(d.getDate() + 15);
+      else if (p === '1M') d.setMonth(d.getMonth() + 1);
+      else if (p === '3M') d.setMonth(d.getMonth() + 3);
+      else if (p === '6M') d.setMonth(d.getMonth() + 6);
+      else if (p === '1Y') d.setFullYear(d.getFullYear() + 1);
+      else if (p === '2Y') d.setFullYear(d.getFullYear() + 2);
+      return d.toISOString().split('T')[0];
+    }
+    function updateSummary() {
+      $('sum-shop').textContent = $('kg-shop').value.trim() || '-';
+      $('sum-mid').textContent = $('kg-mid').value.trim().toUpperCase() || '-';
+      $('sum-exp').textContent = computeExpiry() || '-';
+      const u = $('kg-users').value;
+      $('sum-users').textContent = u === 'UNLIMITED' ? 'Unlimited' : u + ' Users';
+    }
+    function setMsg(txt, err) {
+      const el = $('kg-msg');
+      el.style.color = err ? '#dc2626' : '#059669';
+      el.textContent = txt;
+    }
+    function generateKey() {
+      const mid = $('kg-mid').value.trim().toUpperCase();
+      const shop = $('kg-shop').value.trim();
+      const exp = computeExpiry();
+      const uRaw = $('kg-users').value;
+      const maxUsers = uRaw === 'UNLIMITED' ? 'UNLIMITED' : parseInt(uRaw, 10);
+      if (!mid) return setMsg('Please enter Client Device ID (or ALL).', true);
+      if (!shop) return setMsg('Please enter Pharmacy / Shop Name.', true);
+      if (!exp) return setMsg('Please select Expiry Date.', true);
+
+      const kid = 'PCK-' + new Date().toISOString().slice(0, 10).replace(/-/g, '') + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+      const payloadObj = { kid, mid, shop, exp, maxUsers, issuedAt: new Date().toISOString().slice(0, 10) };
+      const payloadStr = JSON.stringify(payloadObj);
+      const sig = 'SK2-' + hmacSha256Base64(SIGNING_SECRET, payloadStr);
+      $('kg-output').value = utf8ToB64(payloadStr) + '.' + sig;
+      updateSummary();
+      setMsg('License Key generated successfully for ' + shop + ' (' + exp + ')!', false);
+    }
+    async function copyKey() {
+      const val = $('kg-output').value.trim();
+      if (!val) return setMsg('Generate a License Key first!', true);
+      try { await navigator.clipboard.writeText(val); } catch {
+        $('kg-output').select(); document.execCommand('copy');
+      }
+      setMsg('License Key copied to clipboard!', false);
+    }
+    function sendWhatsApp() {
+      const val = $('kg-output').value.trim();
+      if (!val) return setMsg('Generate a License Key first!', true);
+      const digits = ($('kg-wa-phone').value || '').replace(/\D/g, '');
+      const phone = digits.startsWith('01') && digits.length === 11 ? '88' + digits : digits;
+      const msg = '*PharmaCare Pro License Key*\nShop: ' + $('kg-shop').value.trim() + '\nDevice ID: ' + $('kg-mid').value.trim().toUpperCase() + '\nValidity: ' + computeExpiry() + '\n\nLicense Key:\n' + val;
+      const url = (phone ? 'https://wa.me/' + phone : 'https://wa.me/') + '?text=' + encodeURIComponent(msg);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+    function inspectKey() {
+      const raw = $('kg-inspect').value.trim();
+      const out = $('kg-inspect-msg');
+      try {
+        const dot = raw.indexOf('.');
+        const payloadStr = b64ToUtf8(raw.slice(0, dot));
+        const info = JSON.parse(payloadStr);
+        const ok = raw.slice(dot + 1) === 'SK2-' + hmacSha256Base64(SIGNING_SECRET, payloadStr);
+        if (info.mid) $('kg-mid').value = info.mid;
+        if (info.shop) $('kg-shop').value = info.shop;
+        updateSummary();
+        out.style.color = ok ? '#059669' : '#dc2626';
+        out.textContent = (ok ? 'Valid Key' : 'Invalid Signature') + ' | Shop: ' + info.shop + ' | MID: ' + info.mid + ' | Exp: ' + info.exp;
+      } catch {
+        out.style.color = '#dc2626';
+        out.textContent = 'Could not decode key.';
+      }
+    }
+    updateSummary();
+  </script>
+</body>
+</html>
